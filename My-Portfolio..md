@@ -1,11 +1,14 @@
+<h1> Documentation </h1>
 <p>DAY3# Start of project my portfolio with react and bootstrap.</p>
 <p>link-https://www.freecodecamp.org/news/portfolio-app-using-react-618814e35843/ </p>
 
 <p> DAY4# Part 1 of coding sidebar for project "my portfolio". This work go use single page. </p>
 <p>https://carloslevir.com/single-page-application-react-js/</p>
 
+<p>DAY5# Updates from the project portfolio-app, programing of sidebar and content create, tomorrow this two parts will more increased. </p>
 
-Portuguese
+<h3> Documentação em português <h3>
 
 <p>DIA3# Início do projeto do meu portfólio com react e bootstrap.</p>
-<p>DIA4# Part 1 da codificação do sidebar para o projeto "meu portfólio". Este trabalho vai usar página única. </p>1 
+<p>DIA4# Part 1 da codificação do sidebar para o projeto "meu portfólio". Este trabalho vai usar página única. </p>
+<p>DIA5 # Atualizações do portfólio-app do projeto, programação do sidebar e criação de conteúdo, amanhã essas duas partes serão mais ampliadas. </p>
