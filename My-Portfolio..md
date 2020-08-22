@@ -6,9 +6,10 @@
 <p>https://carloslevir.com/single-page-application-react-js/</p>
 
 <p>DAY5# Updates from the project portfolio-app, programing of sidebar and content create, tomorrow this two parts will more increased. </p>
-
+<p>DAY6# Advancing in the coding sidebar, bootstrap and more some concepts. </p>
 <h3> Documentação em português <h3>
 
 <p>DIA3# Início do projeto do meu portfólio com react e bootstrap.</p>
 <p>DIA4# Part 1 da codificação do sidebar para o projeto "meu portfólio". Este trabalho vai usar página única. </p>
-<p>DIA5 # Atualizações do portfólio-app do projeto, programação do sidebar e criação de conteúdo, amanhã essas duas partes serão mais ampliadas. </p>
+<p>DIA5# Atualizações do portfólio-app do projeto, programação do sidebar e criação de conteúdo, amanhã essas duas partes serão mais ampliadas. </p>
+<p>DIA6# Avançando na barra lateral de codificação, bootstrap e mais alguns conceitos.</p>
