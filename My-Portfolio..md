@@ -9,6 +9,8 @@
 <p>DAY6# Advancing in the coding sidebar, bootstrap and more some concepts. </p>
 <p>DAY7# Giving sequence in working of sidebar and deepening the knowledge about HTML5, Bootstrap and React.<p>
 <p>DAY8# Good advance in the sidebar, after a problems with icons, discovery the react-icons library with my friend George Lucas in one of our gambling morning. </p>
+<p>DAY9# Was a starting very hard due the sidebar, this problem me bother daily but the solution this next.</p>
+
 <h3> Documentação em português <h3>
 
 <p>DIA3# Início do projeto do meu portfólio com react e bootstrap.</p>
@@ -17,3 +19,4 @@
 <p>DIA6# Avançando na barra lateral de codificação, bootstrap e mais alguns conceitos.</p>
 <p>DAY7# Dando sequência no trabalho do sidebar e aprofundando os conhecimentos sobre HTML5, Bootstrap e React. <p>
 <p>DIA8# Bom avanço no sidebar, após problemas com ícones, descobri a biblioteca react-icons com meu amigo George Lucas em uma de nossas manhãs de jogo.</p>
+<p>DIA9# Foi um começo muito difícil devido o sidebar, esse problema me incomoda diariamente mas a solução esta a seguir.</p>
