@@ -10,7 +10,8 @@
 <p>DAY7# Giving sequence in working of sidebar and deepening the knowledge about HTML5, Bootstrap and React.<p>
 <p>DAY8# Good advance in the sidebar, after a problems with icons, discovery the react-icons library with my friend George Lucas in one of our gambling morning. </p>
 <p>DAY9# Was a starting very hard due the sidebar, this problem me bother daily but the solution this next.</p>
-<p>DAY 10# Details for sidebar to be done.</p>
+<p>DAY10# Details for sidebar to be done.</p>
+<p>DAY11# Finally the sidebar was done, although some settings are more welcome for improve style.</p>
 
 
 <h3> Documentação em português <h3>
@@ -23,3 +24,5 @@
 <p>DIA8# Bom avanço no sidebar, após problemas com ícones, descobri a biblioteca react-icons com meu amigo George Lucas em uma de nossas manhãs de jogo.</p>
 <p>DIA9# Foi um começo muito difícil devido o sidebar, esse problema me incomoda diariamente mas a solução esta a seguir.</p>
 <p>DIA10# Detalhes para o sidebar ser concluido.</p>
+<p>DIA11# Finalmente a barra lateral foi feita, embora algumas configurações sejam mais bem-vindas para melhorar o estilo.
+</p>
